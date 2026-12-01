@@ -5,6 +5,7 @@
 Módulos instalados automáticamente al instalar únicamente **Facturación** (`account`):
 * `account`, `analytic`, `base`, `base_import`, `base_setup`, `bus`, `contacts`, `digest`, `iap`, `iap_mail`, `mail`, `onboarding`, `payment`, `phone_validation`, `portal`, `product`, `resource`, `sms`, `uom`, `web`, `web_editor`, `web_tour`.
 
+![Facturación instalada](capturaTarea11/moduloFacturacion.png)
 ![Facturación instalada](capturaTarea11/facturacionInstalada.png)
 ![Ventas instalada](capturaTarea11/ventas.png)
 ![Compras instalada](capturaTarea11/compras.png)
@@ -18,7 +19,9 @@ Módulos instalados automáticamente al instalar únicamente **Facturación** (`
 
 ![Datos de la empresa](capturaTarea11/configuracionCompañiaParguelaPLus.png)
 ![Logo de la empresa](capturaTarea11/LogoEmpresa.png)
+![Comprobacion de la empresa](capturaTarea11/comprobacionEmpresa.png)
 ![Ajustes de facturación y opciones contables](capturaTarea11/opcionesContabilidad.png)
+![Diario de banco con IBAN](capturaTarea11/Banco.png)
 ![Diario de banco con IBAN](capturaTarea11/creacionCuentaBancaria.png)
 
 ---
