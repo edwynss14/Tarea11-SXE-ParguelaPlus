@@ -95,8 +95,8 @@ el excel es estricto con los espacios o carácteres que se le añadan de más, e
 | **Facturas emitidas** | **6** | **6** | **0** — Sin diferencias. |
 | **Facturas recibidas** | **5** | **5** | **0** — Sin diferencias. |
 
-* **Verificación adicional:** Comprobados campo a campo 3 contactos al azar (*Ferretería O Castro*, *Clínica Dental Miramar S.L.* e *Infodistribución Galicia S.A.*) y verificada la suma total de facturas emitidas (**10.507,25 €**).
-* **Exportación para gestoría:** Guardada en `datos/exportacion/` sin compatibilidad de importación y solo con los campos contables necesarios.
+* **Verificación adicional:** Comprobados campo a campo 3 contactos al azar y verificada la suma total de facturas emitidas **10.507,25 €**
+* **Exportación para gestoría:** Guardada en `datos/exportacion/` sin compatibilidad de importación y solo con los campos contables necesarios
 
 ![Exportación Facturas Emitidas](capturaTarea11/ExportacionFacturasEmitidas.png)
 ![Exportación Facturas Recibidas](capturaTarea11/ExportacionFacturasRecibidas.png)
@@ -112,7 +112,7 @@ el excel es estricto con los espacios o carácteres que se le añadan de más, e
 
 * **Módulo elegido:** **Proyectos** (`project`).
 * **Por qué frente a los otros:** "ParguelaPlus S.L." presta servicios técnicos y mantenimientos periódicos a empresas, incluye tableros Kanban, etapas, tareas, plazos y tareas recurrentes
-* **Datos introducidos:** Proyecto `Mantenimiento informático - Clínica Dental Miramar S.L.` con etapas (`por hacer`, `en curso`, `hecho`) y 3 tareas reales (*Copia de seguridad mensual*, *Actualización de antivirus* y *Revisión de red*).
+* **Datos introducidos:** Proyecto `Mantenimiento informático - Clínica Dental Miramar S.L.` con etapas (`por hacer`, `en curso`, `hecho`) y 3 tareas reales ("Copia de seguridad mensual", "Actualización de antivirus" y "Revisión de red").
 
 ![Proyecto](capturaTarea11/ProyectoModulo.png)
 ![Proyecto y tareas reales](capturaTarea11/ProyectoTareas.png)
@@ -132,9 +132,9 @@ el excel es estricto con los espacios o carácteres que se le añadan de más, e
 
 | Fecha | Síntoma | Causa | Solución |
 | :--- | :--- | :--- | :--- |
-| 30/11/2026 | No se ven las cuentas contables en categorías | Permiso contable oculto en Community | Activar Mostrar todas las funciones contables* en el usuario |
-| 30/11/2026 | No se aplica el recargo del 5,2 % a *Ferretería O Castro*. | Posición fiscal sin detección automática. | Marcar "Detectar automáticamente" en la posición fiscal |
-| 30/11/2026 | No validación de importaciones (Mayorista) | Odoo es estricto con los separadores y mismo texto | Corregir los espacios puestos y copiar el nombre original |
+| 30/11/2026 | No se ven las cuentas contables en categorías | Permiso contable oculto en Community | Activar Mostrar todas las funciones contables en el usuario |
+| 30/11/2026 | No se aplica el recargo del 5,2 % a "Ferretería O Castro". | Posición fiscal sin detección automática. | Marcar "Detectar automáticamente" en la posición fiscal |
+| 30/11/2026 | No validación de importaciones (Mayorista, Minorista etc...) | Odoo es estricto con los separadores y mismo texto | Corregir los espacios puestos y copiar el nombre original |
 ---
 
 ## 10. Declaración de uso de IA
