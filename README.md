@@ -141,14 +141,17 @@ el excel es estricto con los espacios o carácteres que se le añadan de más, e
 ## Tarea 13. Continuación
 
 **Duplicación de la base real**
+
 <img width="1052" height="579" alt="imagen" src="https://github.com/user-attachments/assets/62ae2d1d-b1a9-493e-a2b9-b0b818003f89" />
 
 **Paso 2 activaciones**
+
 <img width="686" height="201" alt="imagen" src="https://github.com/user-attachments/assets/38e3972d-c471-40e4-b1de-b5f9105fa987" />
 <img width="686" height="201" alt="imagen" src="https://github.com/user-attachments/assets/b1f280a0-e699-4bde-b031-8fcdf5da287a" />
 <img width="686" height="201" alt="imagen" src="https://github.com/user-attachments/assets/ca54f9af-9e52-4b11-9663-c6158a23fc4d" />
 
 **Paso 3 almacenes**
+
 <img width="1102" height="230" alt="imagen" src="https://github.com/user-attachments/assets/d2ef0869-0468-4245-91a5-26783794664d" />
 
 
