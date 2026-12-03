@@ -66,7 +66,8 @@ el excel es estricto con los espacios o carácteres que se le añadan de más, e
 ![Duplicado previo de la base de datos](capturaTarea11/RealDuplicado.png)
 ![Factura en PDF](capturaTarea11/FacturaImprimida.png)
 ![Facturas](capturaTarea11/facturaF2026-0101.png)
-![Factura con recargo de equivalencia](capturaTarea11/FacturaFerreteriaOCastro.png)
+<img width="1847" height="755" alt="imagen" src="https://github.com/user-attachments/assets/bd388776-29f7-4b6a-9daa-976dbc8005f9" />
+
 ![Factura intracomunitaria](capturaTarea11/FacturaTecnologiaDoMinho.png)
 ![Facturas](capturaTarea11/facturaAcademiaCastelao.png)
 ![Facturas](capturaTarea11/FacturaHotelRiaDeArousa.png)
