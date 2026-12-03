@@ -88,9 +88,9 @@ el excel es estricto con los espacios o carácteres que se le añadan de más, e
 
 | Modelo | Filas en la hoja | Registros en Odoo | Diferencia y causa |
 | :--- | :---: | :---: | :--- |
-| **Clientes** | `[6]` | **6** | **0** — Sin diferencias. |
+| **Clientes** | `[8]` | **8** | **0** — Sin diferencias. |
 | **Proveedores** | `[5]` | **5** | **0** — Sin diferencias. |
-| **Personas de contacto** | `[2]` | **4** | **+2** — Registros internos por defecto de Odoo (`Administrator` y `Simplified Invoice Partner (ES)`). |
+| **Personas de contacto** | `[12]` | **14** | **+2** — Registros internos por defecto de Odoo (`Administrator` y `Simplified Invoice Partner (ES)`). |
 | **Productos** | `[14]` | **14** | **0** — Sin diferencias. |
 | **Facturas emitidas** | **6** | **6** | **0** — Sin diferencias. |
 | **Facturas recibidas** | **5** | **5** | **0** — Sin diferencias. |
